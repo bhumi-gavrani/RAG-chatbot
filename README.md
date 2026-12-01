@@ -3,7 +3,7 @@
 A Retrieval-Augmented Generation (RAG) app that answers questions about any PDF you upload, using only the content of that document as its source of truth.
 
 ## Live Demo
-[→ Add your deployed link here after Step 3]
+(https://rag-chatbot-ohvwcpzuqscfdplhmtmxz6.streamlit.app/)
 
 ## Problem & Approach
 Reading long documents (textbooks, policies, reports) to find one answer wastes time. This app lets a user upload a PDF and ask questions in plain English — the system retrieves the most relevant passages and has an LLM generate an answer grounded in them, rather than hallucinating from general knowledge.
